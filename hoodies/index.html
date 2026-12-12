@@ -11,27 +11,31 @@ a{color:inherit;text-decoration:none}
 nav{min-height:76px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;background:#0c0c0c;color:#fff;border-bottom:1px solid #222}
 .logo{font-size:28px;font-weight:900;letter-spacing:6px}
 nav a:not(.logo){font-size:10px;font-weight:800;letter-spacing:2px;color:#ccc}
-.hero{background:#111;color:#fff;padding:52px 5% 42px;text-align:center}
+.hero{background:#111;color:#fff;padding:48px 5% 38px;text-align:center}
 .eyebrow{font-size:9px;letter-spacing:4px;color:#aaa;margin-bottom:14px}
 h1{font-size:clamp(34px,6vw,58px);letter-spacing:4px}
 .hero p{margin-top:12px;color:#aaa;font-size:11px;letter-spacing:3px}
-.gallery{max-width:1320px;margin:auto;padding:35px 4% 80px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-figure{background:#eee;border:1px solid #e1e1df;overflow:hidden}
-figure img{display:block;width:100%;height:auto;object-fit:contain}
-figcaption{padding:15px 18px;background:#fff;font-size:10px;font-weight:900;letter-spacing:2px}
-figure.wide{grid-column:1/-1}
-figure.wide img{max-height:720px;width:100%;object-fit:contain}
+.product{max-width:1180px;margin:38px auto 80px;padding:0 4%}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure{background:#eee;border:1px solid #e1e1df;overflow:hidden;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center}
+figure img{display:block;width:100%;height:100%;object-fit:contain}
+.details{text-align:center;padding:26px 10px 0}
+.details h2{font-size:clamp(20px,3vw,28px);letter-spacing:2px}
+.price{margin-top:12px;font-size:20px;font-weight:800;letter-spacing:1px}
 footer{padding:28px;text-align:center;background:#050505;color:#777;font-size:10px;letter-spacing:2px}
-@media(max-width:650px){.gallery{grid-template-columns:1fr;padding:20px 3% 55px;gap:12px}figure.wide{grid-column:auto}nav{min-height:66px}.logo{font-size:24px}}
+@media(max-width:650px){nav{min-height:66px}.logo{font-size:24px}.product{margin:22px auto 55px;padding:0 3%}.gallery{gap:7px}figure{aspect-ratio:3/4}.details{padding-top:20px}.price{font-size:18px}}
 </style>
 </head>
 <body>
 <nav><a class="logo" href="../">DEV</a><a href="../">← BACK TO HOME</a></nav>
 <header class="hero"><div class="eyebrow">DEV MEN</div><h1>HOODIES</h1><p>DEV HOODIE COLLECTION</p></header>
-<main class="gallery">
-<figure class="wide"><img src="../IMG_2592.jpeg" alt="DEV hoodie front and back"><figcaption>FRONT & BACK</figcaption></figure>
-<figure><img src="../IMG_2588.jpeg" alt="DEV hoodie front view"><figcaption>FRONT VIEW</figcaption></figure>
-<figure><img src="../IMG_2590.jpeg" alt="DEV hoodie back view"><figcaption>BACK VIEW</figcaption></figure>
+<main class="product">
+<section class="gallery" aria-label="DEV hoodie photos">
+<figure><img src="../IMG_2592.jpeg" alt="DEV hoodie front and back"></figure>
+<figure><img src="../IMG_2588.jpeg" alt="DEV hoodie front view"></figure>
+<figure><img src="../IMG_2590.jpeg" alt="DEV hoodie back view"></figure>
+</section>
+<section class="details"><h2>DEV HOODIE</h2><p class="price">AED 120</p></section>
 </main>
 <footer><a href="../">DEV — BUILT DIFFERENT</a></footer>
 <script src="/DEV-Website/search-index.js"></script>
