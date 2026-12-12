@@ -36,7 +36,7 @@
       productKey:'yeahBuddy',
       colorKey:'black',
       image:BASE+'yeah-buddy-front.jfif',
-      price:'AED 75'
+      price:'AED 85'
     },
     {
       name:'DEV One More Rep Tank Top - White',
