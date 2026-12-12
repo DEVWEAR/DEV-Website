@@ -1287,7 +1287,7 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
   </div>
 
   <div class="collection-count">
-    1 PRODUCT
+    2 PRODUCTS
   </div>
 
 </section>
@@ -1316,6 +1316,31 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
     <div class="product-card-name">DEV TANK TOP</div>
     <div class="product-card-price">AED 80</div>
     <div class="product-card-color">BLACK</div>
+  </div>
+</article>
+
+
+<article class="product-card">
+  <div class="product-card-image" data-card="devTankTopWhite">
+    <div class="product-badge">NEW</div>
+    <div class="swipe-label">SWIPE</div>
+    <div class="card-track">
+      <div class="card-slide"><img src="../IMG_2595.jpeg" alt="DEV Tank Top White Front"></div>
+      <div class="card-slide"><img src="../IMG_2597.jpeg" alt="DEV Tank Top White Back"></div>
+      <div class="card-slide"><img src="../IMG_2599.jpeg" alt="DEV Tank Top White Front and Back"></div>
+    </div>
+    <button class="card-arrow left" onclick="cardPrev(event,'devTankTopWhite')">‹</button>
+    <button class="card-arrow right" onclick="cardNext(event,'devTankTopWhite')">›</button>
+    <div class="card-dots">
+      <button class="card-dot active" onclick="cardGoTo(event,'devTankTopWhite',0)"></button>
+      <button class="card-dot" onclick="cardGoTo(event,'devTankTopWhite',1)"></button>
+      <button class="card-dot" onclick="cardGoTo(event,'devTankTopWhite',2)"></button>
+    </div>
+  </div>
+  <div class="product-card-info" onclick="openProduct('devTankTopWhite')">
+    <div class="product-card-name">DEV TANK TOP</div>
+    <div class="product-card-price">AED 80</div>
+    <div class="product-card-color">WHITE</div>
   </div>
 </article>
 
@@ -1730,6 +1755,30 @@ devTankTop:{
   ],
   description:"DEV black tank top with the ONE MORE REP ALWAYS statement on the back. Built for training and everyday wear.",
   stock:"M / L / XL AVAILABLE"
+},
+devTankTopWhite:{
+  id:"dev-tank-top-white",
+  name:"DEV TANK TOP",
+  price:"AED 80",
+  priceValue:80,
+  defaultColor:"white",
+  colors:{
+    white:{
+      label:"WHITE",
+      images:{
+        front:"../IMG_2595.jpeg",
+        back:"../IMG_2597.jpeg",
+        model:"../IMG_2599.jpeg"
+      }
+    }
+  },
+  sizes:[
+    {name:"M",available:true},
+    {name:"L",available:true},
+    {name:"XL",available:true}
+  ],
+  description:"White DEV tank top with the ONE MORE REP ALWAYS statement on the back. Built for training and everyday wear.",
+  stock:"M / L / XL AVAILABLE"
 }
 
 };
@@ -1742,7 +1791,8 @@ let selectedSize=null;
 
 
 const cardState={
-  devTankTop:0
+  devTankTop:0,
+  devTankTopWhite:0
 };
 
 
