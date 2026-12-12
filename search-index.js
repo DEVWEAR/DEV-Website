@@ -14,7 +14,7 @@
       productKey:'closeEyes',
       colorKey:'white',
       image:BASE+'close-eyes-front.jfif',
-      price:'AED 75'
+      price:'AED 85'
     },
     {
       name:'Yujiro × Jack Hanma Tee',
