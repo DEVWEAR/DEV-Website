@@ -1287,7 +1287,7 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
   </div>
 
   <div class="collection-count">
-    1 PRODUCT
+    2 PRODUCTS
   </div>
 
 </section>
@@ -1304,9 +1304,9 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
     <div class="swipe-label">SWIPE</div>
 
     <div class="card-track">
-      <div class="card-slide"><img src="../IMG_2589.jpeg" alt="DEV Hoodie Front"></div>
-      <div class="card-slide"><img src="../IMG_2591.jpeg" alt="DEV Hoodie Back"></div>
-      <div class="card-slide"><img src="../IMG_2593.jpeg" alt="DEV Hoodie Front and Back"></div>
+      <div class="card-slide"><img src="../IMG_2588.jpeg" alt="Black DEV Hoodie Front"></div>
+      <div class="card-slide"><img src="../IMG_2590.jpeg" alt="Black DEV Hoodie Back"></div>
+      <div class="card-slide"><img src="../IMG_2592.jpeg" alt="Black DEV Hoodie Front and Back"></div>
     </div>
 
     <button class="card-arrow left" onclick="cardPrev(event,'devHoodie')">‹</button>
@@ -1323,6 +1323,35 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
     <div class="product-card-name">DEV HOODIE</div>
     <div class="product-card-price">AED 120</div>
     <div class="product-card-color">BLACK</div>
+  </div>
+
+</article>
+
+<!-- WHITE DEV HOODIE -->
+
+<article class="product-card">
+
+  <div class="product-card-image" data-card="devHoodieWhite">
+    <div class="product-badge">NEW</div>
+    <div class="swipe-label">SWIPE</div>
+    <div class="card-track">
+      <div class="card-slide"><img src="../IMG_2589.jpeg" alt="White DEV Hoodie Front"></div>
+      <div class="card-slide"><img src="../IMG_2591.jpeg" alt="White DEV Hoodie Back"></div>
+      <div class="card-slide"><img src="../IMG_2593.jpeg" alt="White DEV Hoodie Front and Back"></div>
+    </div>
+    <button class="card-arrow left" onclick="cardPrev(event,'devHoodieWhite')">‹</button>
+    <button class="card-arrow right" onclick="cardNext(event,'devHoodieWhite')">›</button>
+    <div class="card-dots">
+      <button class="card-dot active" onclick="cardGoTo(event,'devHoodieWhite',0)"></button>
+      <button class="card-dot" onclick="cardGoTo(event,'devHoodieWhite',1)"></button>
+      <button class="card-dot" onclick="cardGoTo(event,'devHoodieWhite',2)"></button>
+    </div>
+  </div>
+
+  <div class="product-card-info" onclick="openProduct('devHoodieWhite')">
+    <div class="product-card-name">DEV HOODIE</div>
+    <div class="product-card-price">AED 120</div>
+    <div class="product-card-color">WHITE</div>
   </div>
 
 </article>
@@ -1345,7 +1374,7 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
     <img
       id="mainImage"
       class="main-image"
-      src="../IMG_2589.jpeg"
+      src="../IMG_2588.jpeg"
       alt="DEV Product">
 
   </div>
@@ -1384,7 +1413,7 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
 
       <img
         id="thumbFront"
-        src="../IMG_2589.jpeg"
+        src="../IMG_2588.jpeg"
         alt="Front">
 
     </div>
@@ -1396,7 +1425,7 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
 
       <img
         id="thumbBack"
-        src="../IMG_2591.jpeg"
+        src="../IMG_2590.jpeg"
         alt="Back">
 
     </div>
@@ -1408,7 +1437,7 @@ nav{min-height:82px;gap:20px;padding:0 5%;}.logo{font-size:36px;letter-spacing:7
 
       <img
         id="thumbModel"
-        src="../IMG_2593.jpeg"
+        src="../IMG_2592.jpeg"
         alt="Model">
 
     </div>
@@ -1724,6 +1753,31 @@ devHoodie:{
     black:{
       label:"BLACK",
       images:{
+        front:"../IMG_2588.jpeg",
+        back:"../IMG_2590.jpeg",
+        model:"../IMG_2592.jpeg"
+      }
+    }
+  },
+  sizes:[
+    {name:"M",available:true},
+    {name:"L",available:true},
+    {name:"XL",available:true}
+  ],
+  description:"DEV hoodie in black. Front logo with the statement print on the back. Built for training, lifestyle and everyday wear.",
+  stock:"SELECT YOUR SIZE"
+},
+
+devHoodieWhite:{
+  id:"dev-hoodie-white",
+  name:"DEV HOODIE",
+  price:"AED 120",
+  priceValue:120,
+  defaultColor:"white",
+  colors:{
+    white:{
+      label:"WHITE",
+      images:{
         front:"../IMG_2589.jpeg",
         back:"../IMG_2591.jpeg",
         model:"../IMG_2593.jpeg"
@@ -1735,7 +1789,7 @@ devHoodie:{
     {name:"L",available:true},
     {name:"XL",available:true}
   ],
-  description:"DEV hoodie in black. Front logo with the statement print on the back. Built for training, lifestyle and everyday wear.",
+  description:"DEV hoodie in white. Front logo with the statement print on the back. Built for training, lifestyle and everyday wear.",
   stock:"SELECT YOUR SIZE"
 }
 
@@ -1749,7 +1803,8 @@ let selectedSize=null;
 
 
 const cardState={
-  devHoodie:0
+  devHoodie:0,
+  devHoodieWhite:0
 }
 
 
