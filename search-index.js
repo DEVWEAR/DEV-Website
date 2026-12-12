@@ -39,12 +39,12 @@
       price:'AED 75'
     },
     {
-      name:'DEV One More Rep Tee',
-      category:'T-Shirts',
+      name:'DEV One More Rep Tank Top - White',
+      category:'Tank Tops',
       colors:['White'],
-      keywords:['dev one more rep tee','one more rep always','one more rep','tee','tshirt','t-shirt','shirt','white','gym','training','lifestyle'],
-      url:BASE+'tshirts/',
-      productKey:'oneMoreRep',
+      keywords:['dev one more rep tank top','one more rep always','one more rep','tank top','tanktop','sleeveless','white','gym','training','lifestyle'],
+      url:BASE+'tank-tops/',
+      productKey:'devTankTopWhite',
       colorKey:'white',
       image:BASE+'IMG_2595.jpeg',
       price:'AED 80'
