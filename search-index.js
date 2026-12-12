@@ -124,7 +124,7 @@
       productKey:'black',
       colorKey:'black',
       image:BASE+'baggy-pants-black-front.jfif',
-      price:''
+      price:'AED 95'
     },
     {
       name:'DEV Baggy Pants - Light Grey',
@@ -135,7 +135,7 @@
       productKey:'light-grey',
       colorKey:'light-grey',
       image:BASE+'baggy-pants-light-grey-front.jpeg',
-      price:''
+      price:'AED 95'
     },
     {
       name:'Hoodies',
