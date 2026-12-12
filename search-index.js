@@ -39,6 +39,17 @@
       price:'AED 75'
     },
     {
+      name:'DEV One More Rep Tee',
+      category:'T-Shirts',
+      colors:['White'],
+      keywords:['dev one more rep tee','one more rep always','one more rep','tee','tshirt','t-shirt','shirt','white','gym','training','lifestyle'],
+      url:BASE+'tshirts/',
+      productKey:'oneMoreRep',
+      colorKey:'white',
+      image:BASE+'IMG_2595.jpeg',
+      price:'AED 80'
+    },
+    {
       name:'DEV Oversized Graphic Tee - Black',
       category:'T-Shirts',
       colors:['Black'],
